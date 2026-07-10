@@ -1,23 +1,21 @@
-
-   /* DevConf 2026 — Landing Page CSS3 Template
+/* DevConf 2026 — Landing Page CSS3 Template
    Author: (MD. SIYAMUL ISLAM) */
- 
 
 /* Google Font */
-body{
+body {
   margin: 0;
   font-family: "Inter", sans-serif;
 }
 
 /* Navbar */
-.navbar{
+.navbar {
   position: sticky;
   top: 0;
   background: #fff;
   border-bottom: 1px solid #e5e7eb;
 }
 
-.navbar-inner{
+.navbar-inner {
   max-width: 1120px;
   margin: 0 auto;
   padding: 18px 32px;
@@ -27,20 +25,20 @@ body{
 }
 
 /* Logo */
-.logo-img{
-    width: 110px;
-    height: auto;
+.logo-img {
+  width: 110px;
+  height: auto;
   object-fit: contain;
 }
 
 /* Navigation */
-.nav-links{
+.nav-links {
   display: flex;
   gap: 30px;
   justify-self: center;
 }
 
-.nav-links a{
+.nav-links a {
   text-decoration: none;
   color: #475569;
   font-size: 15px;
@@ -48,12 +46,12 @@ body{
   transition: 0.3s;
 }
 
-.nav-links a:hover{
+.nav-links a:hover {
   color: #0f172a;
 }
 
 /* Button */
-.btn{
+.btn {
   justify-self: end;
   text-decoration: none;
   background: #2563eb;
@@ -65,17 +63,65 @@ body{
   transition: 0.3s;
 }
 
-.btn:hover{
+.btn:hover {
   background: #1d4ed8;
 }
 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+/* Hero Section */
+
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("assets/banner.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px 0;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.em-connect {
+  color: #81ea09;
+  font-style: italic;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 35px;
+}
+
+.hero .btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #2563eb;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero .btn:hover {
+  background: #1d4ed8;
+}
+
+.hero-crowd {
+  height: 300px;
+  margin-top: 60px;
+}
