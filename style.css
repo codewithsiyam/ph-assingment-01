@@ -13,6 +13,7 @@ body {
   top: 0;
   background: #fff;
   border-bottom: 1px solid #e5e7eb;
+  z-index: 1000;
 }
 
 .navbar-inner {
@@ -95,7 +96,7 @@ body {
 }
 
 .em-connect {
-  color: #81ea09;
+  color: #ffffff;
   font-style: italic;
 }
 
@@ -103,7 +104,7 @@ body {
   font-size: 18px;
   line-height: 1.7;
   color: #cbd5e1;
-  margin-bottom: 35px;
+  margin-bottom: 40px;
 }
 
 .hero .btn {
@@ -111,10 +112,11 @@ body {
   text-decoration: none;
   background: #2563eb;
   color: #fff;
-  padding: 15px 30px;
+  padding: 15px 35px;
   border-radius: 8px;
   font-weight: 600;
   transition: 0.3s;
+  margin-top: 20px;
 }
 
 .hero .btn:hover {
@@ -123,5 +125,83 @@ body {
 
 .hero-crowd {
   height: 300px;
-  margin-top: 60px;
+  margin-top: 80px;
+}
+
+/* Speakers Section */
+
+#speakers {
+  padding: 80px 32px;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-head h2 {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.speakers-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.speaker-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.speaker-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.speaker-photo {
+  height: 260px;
+  overflow: hidden;
+}
+
+.speaker-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.speaker-card:hover .speaker-photo img {
+  transform: scale(1.05);
+}
+
+.speaker-info {
+  padding: 22px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.speaker-info h3 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.role {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
 }
