@@ -27,7 +27,7 @@ body {
 
 /* Logo */
 .logo-img {
-  width: 110px;
+  width: 120px;
   height: auto;
   object-fit: contain;
 }
@@ -68,7 +68,7 @@ body {
   background: #1d4ed8;
 }
 
-/* Hero Section */
+/* Hero Section Start */
 
 .hero {
   background:
@@ -81,7 +81,10 @@ body {
 
   color: #fff;
   text-align: center;
-  padding: 100px 20px 0;
+
+  min-height: 640px;
+  padding: 60px 20px 60px;
+  box-sizing: border-box;
 }
 
 .hero-content {
@@ -91,20 +94,21 @@ body {
 
 .hero h1 {
   font-size: 60px;
-  font-weight: 800;
+  font-weight: 700;
   margin-bottom: 20px;
 }
 
 .em-connect {
   color: #ffffff;
   font-style: italic;
+  font-weight: 700;
 }
 
 .hero p {
   font-size: 18px;
   line-height: 1.7;
   color: #cbd5e1;
-  margin-bottom: 40px;
+  margin-bottom: 0;
 }
 
 .hero .btn {
@@ -112,20 +116,35 @@ body {
   text-decoration: none;
   background: #2563eb;
   color: #fff;
-  padding: 15px 35px;
+  padding: 16px 36px;
+  font-size: 16px;
   border-radius: 8px;
   font-weight: 600;
   transition: 0.3s;
-  margin-top: 20px;
+  margin-top: 180px;
 }
 
 .hero .btn:hover {
   background: #1d4ed8;
 }
 
-.hero-crowd {
-  height: 300px;
-  margin-top: 80px;
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+    padding: 70px 20px 40px;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .hero .btn {
+    margin-top: 100px;
+    padding: 14px 28px;
+    font-size: 14px;
+  }
 }
 
 /* Speakers Section */
@@ -302,7 +321,7 @@ body {
   color: #fff;
 }
 .price-card.featured .eyebrow {
-  color: #fbbf24; /* golden */
+  color: #fbbf24;
 }
 .price-card.featured .per {
   color: rgba(255, 255, 255, 0.65);
@@ -315,7 +334,7 @@ body {
   color: rgba(255, 255, 255, 0.85);
 }
 .price-card.featured li::before {
-  color: #fbbf24; /* golden */
+  color: #fbbf24;
 }
 /* Buttons */
 .btn-block {
@@ -353,7 +372,7 @@ body {
 .btn-outline:hover {
   border-color: #2a3243;
   color: #111827;
-  background: #eff6ff; /* same hover bg as Get Standard */
+  background: #eff6ff;
 }
 
 /* Pro card button - solid blue */
@@ -385,6 +404,8 @@ body {
   }
 }
 
+/* ---------- Hackathon Section (AI-Generated) ---------- */
+
 
 :root {
   --navy-950: #0f172a;
@@ -396,7 +417,6 @@ body {
   --radius-lg: 16px;
 }
 
-/* ---------- Hackathon Section (AI-Generated) ---------- */
 .hackathon {
   position: relative;
   padding: 100px 30px;
@@ -548,5 +568,105 @@ body {
   }
   .prize-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: var(--navy-950);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 40px 30px 24px;
+}
+
+.footer-top {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Logo */
+.footer-top .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer-top .logo {
+  display: flex;
+  align-items: center;
+}
+.footer-logo-img {
+  height: 40px;     
+  width: auto;
+  object-fit: contain;
+}
+
+/* Right side: socials + links */
+.footer-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.social-links a {
+  color: rgba(255, 255, 255, 0.55);
+  display: flex;
+  transition: color 0.2s ease;
+}
+.social-links a:hover {
+  color: var(--gold-500);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer-links a:hover {
+  color: #fff;
+}
+
+/* Divider */
+.site-footer hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: var(--max-w);
+  margin: 28px auto 20px;
+}
+
+/* Copyright */
+.footer-bottom {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  text-align: center;
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  .footer-right {
+    width: 100%;
+    justify-content: space-between;
   }
 }
