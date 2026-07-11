@@ -206,9 +206,7 @@ body {
   line-height: 1.6;
 }
 
-/* =========================
-   Pricing Section
-========================= */
+/* Pricing Section */
 .pricing {
   padding: 100px 30px;
   background: #f8fafc;
@@ -218,11 +216,12 @@ body {
   margin-bottom: 55px;
 }
 .pricing .section-head h2 {
-  font-size: 56px;
-  font-weight: 800;
+  font-size: 42px;
+  font-weight: 700;
   color: #0f172a;
   margin-bottom: 14px;
 }
+
 .pricing .section-head p {
   font-size: 18px;
   color: #64748b;
@@ -251,12 +250,15 @@ body {
   color: #64748b;
   margin-bottom: 18px;
 }
+
 .price-card .amount {
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 1;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.1;
   color: #0f172a;
+  letter-spacing: -0.5px;
 }
+
 .price-card .per {
   margin-top: 10px;
   margin-bottom: 24px;
@@ -272,7 +274,7 @@ body {
   flex: 1;
   margin: 0 0 22px;
   padding: 0;
-  list-style: none; /* fixes double dot issue */
+  list-style: none;
 }
 .price-card ul li {
   position: relative;
@@ -380,5 +382,171 @@ body {
     font-size: 18px;
     color: #64748b;
     margin-bottom: 0;
+  }
+}
+
+
+:root {
+  --navy-950: #0f172a;
+  --navy-900: #1a2340;
+  --gold-500: #fbbf24;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+  --max-w: 1120px;
+  --radius-lg: 16px;
+}
+
+/* ---------- Hackathon Section (AI-Generated) ---------- */
+.hackathon {
+  position: relative;
+  padding: 100px 30px;
+  background: radial-gradient(
+    ellipse at 50% -10%,
+    var(--navy-900) 0%,
+    var(--navy-950) 55%
+  );
+  color: #fff;
+  overflow: hidden;
+}
+.hackathon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 70%);
+  pointer-events: none;
+}
+.hackathon .section-head {
+  position: relative;
+  text-align: center;
+  margin-bottom: 55px;
+}
+.hackathon .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--gold-500);
+  margin-bottom: 14px;
+}
+.hackathon .eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-500);
+  box-shadow: 0 0 8px 1px var(--gold-500);
+}
+.hackathon .section-head h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.hackathon .section-head p {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.6);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.prize-grid {
+  position: relative;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 48px;
+}
+.prize-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--radius-lg);
+  padding: 32px 26px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease,;
+    background 0.25s ease;
+}
+.prize-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.06);
+}
+.prize-card.grand {
+  background: linear-gradient(
+    160deg,
+    rgba(251, 191, 36, 0.1),
+    rgba(255, 255, 255, 0.03)
+  );
+  border-color: rgba(251, 191, 36, 0.35);
+  box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.08),
+    0 20px 40px -20px rgba(251, 191, 36, 0.25);
+}
+.prize-card.grand:hover {
+  border-color: rgba(251, 191, 36, 0.55);
+  transform: translateY(-6px);
+}
+.prize-card .amount {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, var(--gold-500), #f3d089);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.5px;
+}
+.prize-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.prize-card p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+}
+.hackathon-cta {
+  position: relative;
+  text-align: center;
+}
+.btn-gold {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--gold-500), #f3d089);
+  color: #1a1300;
+  border: none;
+  font-weight: 700;
+  padding: 16px 38px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -8px rgba(251, 191, 36, 0.5);
+}
+.hackathon-cta p {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 13.5px;
+  margin-top: 16px;
+}
+@media (max-width: 992px) {
+  .hackathon {
+    padding: 70px 24px;
+  }
+  .hackathon .section-head h2 {
+    font-size: 32px;
+  }
+  .prize-grid {
+    grid-template-columns: 1fr;
   }
 }
