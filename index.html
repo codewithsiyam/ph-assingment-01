@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -9,7 +9,7 @@
     />
     <title>DevConf 2026 - Code. Connect. Create</title>
 
-    <!-- DevConf 2026 — Landing Page HTML5 Template; Author: (MD. SIYAMUL ISLAM) -->
+    <!-- =========== DevConf 2026 — Landing Page HTML5 Template; Author: (MD. SIYAMUL ISLAM) ============ -->
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,12 +18,17 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <!-- === Stylesheet === -->
 
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <!-- ===== Navbar ===== -->
+    <!-- ========= Navbar ======== -->
     <header class="navbar">
       <div class="navbar-inner">
         <div class="logo">
@@ -45,7 +50,7 @@
       </div>
     </header>
 
-    <!-- ===== Hero Section ===== -->
+    <!-- ========== Hero Section =========== -->
 
     <section class="hero">
       <div class="hero-content">
@@ -60,14 +65,15 @@
       </div>
     </section>
 
-    <!-- ===== Speakers Section ===== -->
+    <!-- ========= Speakers Section =========== -->
+
     <section id="speakers">
       <div class="section-head">
         <h2>Meet the Speakers</h2>
       </div>
 
       <div class="speakers-grid">
-        <!-- Speaker 1 -->
+        <!-- === Speaker === 1 -->
         <div class="speaker-card">
           <div class="speaker-photo">
             <img src="./assets/andrej.png" alt="Andrej Karpathy" />
@@ -79,7 +85,7 @@
           </div>
         </div>
 
-        <!-- Speaker 2 -->
+        <!-- === Speaker === 2 -->
         <div class="speaker-card">
           <div class="speaker-photo">
             <img src="./assets/demis.png" alt="Demis Hassabis" />
@@ -91,7 +97,7 @@
           </div>
         </div>
 
-        <!-- Speaker 3 -->
+        <!-- === Speaker 3 === -->
         <div class="speaker-card">
           <div class="speaker-photo">
             <img src="./assets/gary.png" alt="Gary Marcus" />
@@ -103,7 +109,7 @@
           </div>
         </div>
 
-        <!-- Speaker 4 -->
+        <!-- === Speaker 4 === -->
         <div class="speaker-card">
           <div class="speaker-photo">
             <img src="./assets/mustafa.png" alt="Mustafa Suleyman" />
@@ -117,7 +123,7 @@
       </div>
     </section>
 
-    <!-- === Pricing Section ===-->
+    <!-- =========== Pricing Section ============-->
 
     <section class="pricing" id="pricing">
       <div class="section-head">
@@ -126,11 +132,11 @@
       </div>
 
       <div class="pricing-grid">
-        <!-- Standard -->
+        <!-- === Standard === -->
         <div class="price-card">
           <span class="eyebrow">STANDARD</span>
 
-          <div class="amount">$399</div>
+          <div class="price-amount">$399</div>
           <div class="per">per person</div>
 
           <hr />
@@ -149,11 +155,11 @@
           </a>
         </div>
 
-        <!-- Pro -->
+        <!-- === Pro === -->
         <div class="price-card featured">
           <span class="eyebrow">PRO</span>
 
-          <div class="amount">$749</div>
+          <div class="price-amount">$749</div>
           <div class="per">per person</div>
 
           <hr />
@@ -170,11 +176,11 @@
           <a href="#pricing" class="btn btn-primary btn-block"> Get Pro </a>
         </div>
 
-        <!-- Team -->
+        <!-- === Team === -->
         <div class="price-card">
           <span class="eyebrow">TEAM</span>
 
-          <div class="amount">$5,999</div>
+          <div class="price-amount">$5,999</div>
           <div class="per">Up to 10 people</div>
 
           <hr />
@@ -193,52 +199,199 @@
       </div>
     </section>
 
-    <!-- -------===== AI-Generated Section: Hackathon =====------ -->
+    <!-- ===========================
+        AI HACKATHON SECTION
+=========================== -->
+
     <section class="hackathon" id="hackathon">
-      <div class="section-head">
-        <span class="eyebrow">NEW FOR 2026</span>
-        <h2>The Overnight Build</h2>
-        <p>
-          A 24-hour hackathon on the second night of DevConf 2026. Grab a team,
-          pick a track, and ship something real before sunrise.
-        </p>
-      </div>
+      <!-- Decorative Blurs -->
 
-      <div class="prize-grid">
-        <div class="prize-card grand">
-          <div class="amount">$10,000</div>
-          <h4>Grand Prize</h4>
-          <p>
-            Awarded to the single best build across every track, judged live by
-            our speaker lineup on the closing day main stage.
-          </p>
+      <div class="blur blur-1"></div>
+      <div class="blur blur-2"></div>
+
+      <div class="floating-dot dot-1"></div>
+      <div class="floating-dot dot-2"></div>
+      <div class="floating-dot dot-3"></div>
+      <div class="floating-dot dot-4"></div>
+      <div class="floating-dot dot-5"></div>
+
+      <div class="hackathon-container">
+        <!-- === Hero Area === -->
+
+        <div class="hackathon-hero">
+          <!-- Left -->
+
+          <div class="hackathon-content">
+            <span class="hackathon-eyebrow">
+              <i class="fa-solid fa-bolt"></i>
+              NEW FOR DEVCONF 2026
+            </span>
+
+            <h2>The <span>Overnight</span> Build</h2>
+
+            <p>
+              A 24-hour AI Hackathon where developers, designers and founders
+              collaborate to build real-world products before sunrise.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#" class="btn-gold"> Register Team </a>
+
+              <a href="#" class="btn-outline"> Learn More </a>
+            </div>
+          </div>
+
+          <!-- Right -->
+
+          <div class="hackathon-image">
+            <img src="./assets/hackathon2026.png" alt="Laptop" />
+          </div>
         </div>
 
-        <div class="prize-card">
-          <div class="amount">$5,000</div>
-          <h4>Best Use of AI</h4>
-          <p>
-            For the team that pushes an AI model or agent into a shipped product
-            in the most inventive, useful way.
-          </p>
+        <!-- === Statistics === -->
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>48</h3>
+
+            <span>Hours Build</span>
+          </div>
+
+          <div class="stat-card">
+            <h3>120+</h3>
+
+            <span>Developers</span>
+          </div>
+
+          <div class="stat-card">
+            <h3>25</h3>
+
+            <span>Mentors</span>
+          </div>
+
+          <div class="stat-card">
+            <h3>$17.5K</h3>
+
+            <span>Prize Pool</span>
+          </div>
         </div>
 
-        <div class="prize-card">
-          <div class="amount">$2,500</div>
-          <h4>Audience Choice</h4>
-          <p>
-            Voted on by every attendee in the room during the Friday morning
-            demo showcase. Bring snacks, win votes.
-          </p>
-        </div>
-      </div>
+        <!-- === Prize Cards === -->
 
-      <div class="hackathon-cta">
-        <a href="#" class="btn-gold">Reserve Your Team Slot</a>
-        <p>
-          Open to Pro and Team ticket holders. Teams of 2–5. Laptops, mentors,
-          and coffee provided all night.
-        </p>
+        <div class="prize-grid">
+          <div class="prize-card grand">
+            <div class="icon">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+
+            <div class="card-content">
+              <div class="amount">$10,000</div>
+
+              <h3>Grand Prize</h3>
+
+              <p>Best overall project selected by judges.</p>
+
+              <span class="badge"> Most Prestigious </span>
+            </div>
+          </div>
+
+          <div class="prize-card">
+            <div class="icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div class="card-content">
+              <div class="amount">$5,000</div>
+
+              <h3>Best AI Solution</h3>
+
+              <p>Creative and practical AI application.</p>
+
+              <span class="badge"> AI Award </span>
+            </div>
+          </div>
+
+          <div class="prize-card">
+            <div class="icon">
+              <i class="fa-solid fa-users"></i>
+            </div>
+
+            <div class="card-content">
+              <div class="amount">$2,500</div>
+
+              <h3>Audience Choice</h3>
+
+              <p>Selected by community voting.</p>
+
+              <span class="badge"> People's Pick </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- === Timeline === -->
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>8:00 PM</span>
+
+            <h4>Opening Ceremony</h4>
+          </div>
+
+          <div class="timeline-item">
+            <span>9:00 PM</span>
+
+            <h4>Team Formation</h4>
+          </div>
+
+          <div class="timeline-item">
+            <span>10:00 PM</span>
+
+            <h4>Hack Begins</h4>
+          </div>
+
+          <div class="timeline-item">
+            <span>8:00 AM</span>
+
+            <h4>Project Demo</h4>
+          </div>
+
+          <div class="timeline-item">
+            <span>10:00 AM</span>
+
+            <h4>Award Ceremony</h4>
+          </div>
+        </div>
+
+        <!-- === Sponsors === -->
+
+        <div class="sponsors">
+          <p>Powered By</p>
+
+          <div class="sponsor-list">
+            <span>OpenAI</span>
+
+            <span>GitHub</span>
+
+            <span>NVIDIA</span>
+
+            <span>Cloudflare</span>
+
+            <span>Microsoft</span>
+          </div>
+        </div>
+
+        <!-- === CTA === -->
+
+        <div class="hackathon-cta">
+          <h3>Ready To Build The Future?</h3>
+
+          <p>
+            Join hundreds of developers and create something amazing in one
+            unforgettable night.
+          </p>
+
+          <a href="#" class="btn-gold"> Reserve Your Team Slot </a>
+        </div>
       </div>
     </section>
 
